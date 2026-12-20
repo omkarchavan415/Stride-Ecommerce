@@ -61,10 +61,4 @@ Run `npm test` for tests of price calculation, invalid delivery details, duplica
 
 This is a local cash-on-delivery demo. No real payments, shipping, accounts or inventory reservations are provided. Cart data stays in one browser. The database stores delivery details, so use fictional data. Each size is limited to ten pairs per order.
 
-## AI development experience
 
-OpenAI Codex helped with implementation and testing. Product visuals were generated with OpenAI image generation.
-
-### Code0 activity log
-
-No Code0 activities have been verified yet. For each activity, record the actual suggestion, how it was independently checked and what changed.
